@@ -1,0 +1,13 @@
+# Compiler output
+out/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+package.bluej
+*.ctxt
